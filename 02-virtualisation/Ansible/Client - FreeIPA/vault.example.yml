@@ -1,0 +1,4 @@
+---
+# Copiez ce fichier vers vault.yml, renseignez le secret, puis chiffrez-le :
+# ansible-vault encrypt vault.yml
+vault_ipa_admin_password: "CHANGE_ME"

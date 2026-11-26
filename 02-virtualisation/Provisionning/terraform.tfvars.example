@@ -1,0 +1,5 @@
+proxmox_endpoint = "https://proxmox.example.invalid:8006/api2/json"
+proxmox_username = "terraform-user@pam"
+proxmox_password = "CHANGE_ME"
+proxmox_insecure = false
+cloud_init_file_id = "local:snippets/cloud-init.yaml"

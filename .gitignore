@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+.terraform.lock.hcl
+
+# Ansible secrets
+**/vault.yml
+**/vault.yaml
+
+# Local files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
