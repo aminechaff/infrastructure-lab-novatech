@@ -1,4 +1,4 @@
-# NovaTech — Infrastructure sécurisée multi-sites
+# NovaTech - Infrastructure sécurisée multi-sites
 
 Projet académique de Mastère Expert en cybersécurité consacré à la conception, au déploiement et à la gouvernance d'une infrastructure souveraine et majoritairement open source.
 
